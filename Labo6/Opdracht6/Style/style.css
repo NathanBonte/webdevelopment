@@ -1,0 +1,8 @@
+.checklist {
+    list-style: url("../Image/unchecked_box_icon.png");
+    padding-left: 30px;
+}
+
+.checked {
+    list-style: url("../Image/checked_box_icon.png");
+}
