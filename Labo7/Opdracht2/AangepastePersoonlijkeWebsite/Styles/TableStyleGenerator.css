@@ -1,0 +1,92 @@
+/* DE CSS-CODE VAN TABEL STYLE GENERATOR*/
+
+table {
+    border-collapse: collapse;
+    text-align: left;
+    width: 50%;
+    margin: 20px auto 20px auto;
+    font: normal 12px/150% Arial, Helvetica, sans-serif;
+    background: #fff;
+    overflow: hidden;
+    border: 3px solid black;
+    border-radius: 20px;
+}
+
+table td, table th {
+    padding: 11px 20px;
+}
+
+table thead th {
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#006699', endColorstr='#00557F');
+    background: #006699 linear-gradient(to bottom, #006699 5%, #00557F 100%);
+    color: #FFFFFF;
+    font-size: 17px;
+    font-weight: bold;
+    border-left: 3px solid #000000;
+}
+
+table thead th:first-child {
+    border: none;
+}
+
+table tbody td {
+    color: #00496B;
+    border-left: 3px solid #000000;
+    font-size: 19px;
+    font-weight: normal;
+}
+
+table tbody .alt td {
+    background: #6BABF4;
+    color: #00496B;
+}
+
+table tbody td:first-child {
+    border-left: none;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+table tfoot td div {
+    border-top: 1px solid #000000;
+    background: #E1EEF4;
+}
+
+table tfoot td {
+    padding: 0;
+    font-size: 17px
+}
+
+table tfoot td div {
+    padding: 10px;
+}
+
+table tfoot td ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: right;
+}
+
+table tfoot li {
+    display: inline;
+}
+
+table tfoot li a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 2px 8px;
+    margin: 1px;
+    color: #FFFFFF;
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#006699', endColorstr='#00557F');
+    background: #006699 linear-gradient(to bottom, #006699 5%, #00557F 100%);
+}
+
+table tfoot ul.active, table tfoot ul a:hover {
+    text-decoration: none;
+    border-color: #006699;
+    color: #FFFFFF;
+    background: #00557F none;
+}
