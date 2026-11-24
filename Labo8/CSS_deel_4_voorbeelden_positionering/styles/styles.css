@@ -1,3 +1,7 @@
+nav {
+	clear : both;
+}
+
 div {
 	text-align:center;
 }
@@ -6,7 +10,7 @@ div {
 	width:100px;
 	height:100px;
 	background:red;
-	display:inline-block;
+	display: inline-block;
 }
 
 .tall {
@@ -26,6 +30,3 @@ div {
 	clear:both;
 	background:blue;
 }
-
-
-/* ANTW: voor elke div heeft ie een spatie gezet */
