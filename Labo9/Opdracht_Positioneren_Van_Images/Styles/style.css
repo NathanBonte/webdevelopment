@@ -1,0 +1,35 @@
+body {
+    font-size: 1.25em;
+    margin: 0;
+}
+
+article {
+    margin: 10px;
+    background-color: rgb(192 232 232 / 0.36);
+    min-height: 280px;
+    padding-left: 10px;
+}
+
+p {
+    line-height: 1.25;
+    margin: 0;
+}
+
+article:nth-of-type(odd) {
+    border: 1px solid black;
+}
+
+article:nth-of-type(odd) img {
+    float: left;
+    margin: 0 10px 0 0;
+}
+
+article:nth-of-type(even) {
+    border: 1px solid black;
+}
+
+article:nth-of-type(even) img {
+    float: right;
+    margin: 0 10px 0 0;
+    padding-left: 10px;
+}

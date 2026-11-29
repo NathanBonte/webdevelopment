@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 95%;
+    margin: 0 auto 0 auto;
+    padding: 0;
+}
+
+.top {
+    height: 200px;
+    background-image: url("../images/bgsky3.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: darkblue;
+}
+
+#top-header-titel {
+    font-size: 300%;
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+#onder-header-titel {
+    font-size: 240%;
+    text-align: center;
+    font-weight: bold;
+}
+
+header img {
+    position: absolute;
+    top: 60px;
+    right: 250px;
+
+}
+
+.nieuws {
+    width: 25%;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+    float: right;
+    box-sizing: border-box;
+
+}
+
+.nieuws p {
+    color: #666666;
+    font-size: 90%;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-bottom: 40px;
+}
+
+.nieuws h3 {
+    color: white;
+    background-color: blue;
+    text-align: center;
+    font-size: 120%;
+}
+
+main {
+    width: 75%;
+    padding-right: 10px;
+    float: left;
+    box-sizing: border-box;
+
+}
+
+.logo {
+    width: 15%;
+    float: left;
+    box-sizing: border-box;
+}
+
+main div img {
+    margin: 20px 20px 0 20px;
+}
+
+.introduction {
+    background-color: white;
+    color: black;
+    text-align: justify;
+}
+
+.introduction span {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.introduction p {
+    margin: 20px 30px 20px 0;
+    padding-left: 100px;
+    float: left;
+    width: 75%;
+    box-sizing: border-box;
+}
+
+.gallery {
+    clear: both;
+    background-color: #999999;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.foto {
+    background-color: white;
+    border: 1px #999999 dotted;
+    display: inline-block;
+    margin: 20px;
+    vertical-align: top;
+}
+
+.foto img {
+    width: 180px;
+    height: 180px;
+    margin: 10px;
+}
+
+.bottom {
+    clear: both;
+    background-color: #666666;
+    color: white;
+    line-height: 2em;
+}
+
+.block {
+    padding-left: 120px;
+    display: inline-block;
+}
+
+div a {
+    color: white;
+}
+
+a:hover {
+    color: red;
+}
+
+.copyright {
+    text-align: center;
+    color: black;
+    background-color: white;
+
+}
