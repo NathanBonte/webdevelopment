@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Oefening Flexbox</title>
+    <style>
+        body {
+            padding: 0;
+            width: 90%;
+            margin: 0 auto;
+        }
+
+        p {
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+            background-color: lightsteelblue;
+        }
+
+        main {
+            min-height: 200px;
+        }
+
+        #left {
+            background-color: lightblue;
+            width: 75%;
+        }
+
+        #right {
+            background-color: lightcoral;
+            width: 25%;
+        }
+
+        footer {
+            text-align: center;
+            background-color: lightgreen;
+        }
+
+        .flex-container {
+            display: flex;
+            flex-wrap: wrap;
+        }
+    </style>
+
+</head>
+<body>
+
+<header>
+    <p>blablabla</p>
+    <p>blablabla</p>
+</header>
+
+<main class="flex-container">
+    <section id="left">
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+        <p>blablabla</p>
+    </section>
+
+    <section id="right">
+        <p>promotie</p>
+        <p>promotie</p>
+    </section>
+</main>
+
+<footer>
+    <p>blablabla</p>
+</footer>
+
+<nav>
+    <ul>
+        <li><a href="../index.html">Terug</a></li>
+    </ul>
+</nav>
+</body>
+</html>

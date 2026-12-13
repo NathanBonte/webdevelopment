@@ -1,0 +1,148 @@
+html {
+    background-color: #333;
+    font-family: helvetica;
+}
+
+* {
+    padding: 10px;
+}
+
+body {
+    font-size: 1em;
+    margin: 5px;
+}
+
+header, footer {
+    background: #ddaa00;
+
+}
+
+header a, footer a {
+    color:   #ddaa00;
+}
+
+nav {
+    background-color: #ccc;
+    padding: 5px 2px;
+}
+
+main {
+    background-color: grey;
+}
+
+section {
+    margin: 5px;
+}
+
+nav a {
+    margin: 0 5px;
+    border: 1px solid #ccc;
+}
+
+section a {
+    border: 1px solid #333;
+}
+
+h1 {
+    margin: 0;
+}
+
+img {
+    padding: 0;
+}
+
+/* Tot zover de gegeven layout */
+
+/*Hieronder aanpassingen aan de CSS om ervoor te zorgen dat het meer op het screenshot lijkt van in de opdracht*/
+
+body {
+    background-color: white;
+}
+
+header {
+    color: white;
+}
+
+nav a {
+    border: black solid 1px;
+    background-color: white;
+    text-decoration: none;
+    color: #ddaa00;
+    text-align: center;
+}
+
+div a {
+    border: #666666 solid 1px;
+}
+
+footer a {
+    color: -webkit-link;
+    text-decoration: underline;
+}
+
+/* NU: FLEXBOX styling*/
+
+header {
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+nav a {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    flex: 1 1 auto;
+}
+
+div {
+    background-color: white;
+    flex: 5 1 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+div a {
+    flex-grow: 1;
+    flex-shrink: 1;
+    text-align: center;
+    text-decoration: none;
+    color: #666666;
+}
+
+div img {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+div p {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+footer {
+    text-align: center;
+}
+
+
+@media screen and (min-width: 700px){
+    main {
+        flex-direction: row;
+    }
+
+    div {
+        width: 20%;
+    }
+
+}
+

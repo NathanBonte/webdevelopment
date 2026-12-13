@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Demo Flexbox</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        .box1{background:green;}
+        .box2{background:blue;}
+        .box3{background:red;}
+        .box4{background:magenta;}
+        .box5{background:yellow;}
+        .box6{background:pink;}
+
+        .container {
+            display: flex;
+            border: 3px solid black;
+            flex-direction: row;
+            flex-wrap: wrap;
+            padding: 0;
+        }
+
+        .box {
+            flex: 1 1 auto; /*DIT IS VOOR DEEEFAULT!!! */
+            font-size: 4em;
+            padding: 15px;
+            width: 120px;
+        }
+
+        .boxA {
+            flex: 1 1 auto;
+            font-size: 4em;
+            padding: 15px;
+            width: 120px;
+        }
+
+        .boxB {
+            flex: 5 1 auto;
+            font-size: 4em;
+            padding: 15px;
+            width: 120px;
+        }
+    </style>
+
+</head>
+<body>
+<div class = "container">
+    <div class = "boxA box1">One</div>
+    <div class = "boxB box2">two</div>
+    <div class = "boxA box3">three</div>
+    <div class = "boxB box4">four</div>
+    <div class = "boxA box5">five</div>
+    <div class = "boxA box6">six</div>
+</div>
+
+<nav>
+    <ul>
+        <li><a href="../index.html">Terug</a></li>
+    </ul>
+</nav>
+</body>
+</html>
